@@ -4,6 +4,7 @@ class AdnekoHeader extends HTMLElement {
     const root = this.attachShadow({mode:"open"});
     const onHome = location.pathname === "/" || /\/index\.html$/i.test(location.pathname);
     const homeHref = onHome ? "#inicio" : "index.html#inicio";
+    const onCatalog = /\/catalogo\.html$/i.test(location.pathname);
     const contactHref = onHome ? "#contacto" : "index.html#contacto";
     root.innerHTML = `
       <style>
@@ -32,7 +33,7 @@ class AdnekoHeader extends HTMLElement {
           <button class="menu" type="button" aria-expanded="false" aria-controls="adneko-global-links">Menú</button>
           <nav class="links" id="adneko-global-links" aria-label="Navegación principal">
             <a href="quienes-somos.html">Quiénes somos</a>
-            <a href="catalogo.html">Catálogo</a>
+            ${onCatalog ? '' : '<a href="catalogo.html">Catálogo</a>'}
             <a href="blog.html">Blog</a>
             <a href="${contactHref}" class="nav-cta">Hablemos</a>
           </nav>
