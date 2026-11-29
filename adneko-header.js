@@ -35,7 +35,6 @@ class AdnekoHeader extends HTMLElement {
             <a href="catalogo.html">Catálogo</a>
             <a href="blog.html">Blog</a>
             <a href="brand-space.html">Brand Space</a>
-            <a href="development-board.html">Development Board</a>
             <a href="${contactHref}" class="nav-cta">Hablemos</a>
           </nav>
         </div>

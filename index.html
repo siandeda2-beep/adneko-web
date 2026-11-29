@@ -53,7 +53,7 @@ header{background:#07101eea;border-bottom:1px solid #9fb5d139;position:relative;
 .founder p{color:#c8d5e6;line-height:1.6;font-size:15px;margin:0;max-width:560px}
 .catalog-head{background:linear-gradient(90deg,#06101b7a,#06101b2d);backdrop-filter:blur(4px);border:1px solid transparent;padding:30px 36px;margin-bottom:28px;display:flex;justify-content:space-between;align-items:end;gap:30px;position:relative;isolation:isolate;overflow:hidden}.catalog-head:before{content:"";position:absolute;inset:0;padding:.35px;background:conic-gradient(from var(--edge-angle,0deg),#24394b 0 70%,#4d8fb2 78%,#8ee7ff 84%,#fff 87%,#54d5ff 90%,#467995 95%,#24394b 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;z-index:2;filter:drop-shadow(0 0 .6px #63d9ff33);animation:edgeSweep 5.8s linear infinite}
 .catalog-head p{max-width:330px;color:#d0d9e8;line-height:1.6}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .card{min-height:255px;background:#06101b38;border:1px solid transparent;backdrop-filter:blur(5px);padding:30px;display:flex;flex-direction:column;justify-content:space-between;position:relative;isolation:isolate;overflow:hidden;transition:background .25s ease,transform .25s ease,box-shadow .25s ease}
 .card:before{content:"";position:absolute;inset:0;padding:.35px;background:conic-gradient(from var(--edge-angle,0deg),#24394b 0 70%,#4d8fb2 78%,#8ee7ff 84%,#ffffff 87%,#54d5ff 90%,#467995 95%,#24394b 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;z-index:2;filter:drop-shadow(0 0 .6px #63d9ff33);animation:edgeSweep 5.8s linear infinite}
 .card:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,#b9ecff0a 49%,transparent 63%);transform:translateX(-120%);transition:transform .8s ease;pointer-events:none;z-index:-1}
@@ -134,28 +134,35 @@ footer{background:#06101b6e;border-top:1px solid #a2b7d139;padding:32px 0;color:
 <div class="section-label">Portafolio</div>
 <h2>Sistemas y soluciones</h2>
 </div>
-<p>Explore nuestras soluciones web y SaaS, apps, sistemas NEKO y servicios digitales.</p>
+<p>Explore nuestras divisiones de software, inteligencia artificial, robótica y servicios digitales.</p>
 </div>
 <div class="grid">
 <a class="card" href="software-saas.html" aria-label="Ver Software y SaaS">
 <small>CATÁLOGO</small>
 <div>
 <h3>Software &amp; SaaS</h3>
-<p>Sistemas web de reservas, software SaaS y apps para atender clientes y gestionar su negocio.</p>
+<p>Soluciones web, SaaS y apps para gestionar reservas, atender clientes y organizar la operación de su negocio.</p>
 </div>
 </a>
 <a class="card" href="inteligencia-autonomia.html" aria-label="Ver Inteligencia y autonomía">
 <small>CATÁLOGO</small>
 <div>
 <h3>Inteligencia &amp; autonomía</h3>
-<p>NEKO Remote y NEKO Live.</p>
+<p>Sistemas de inteligencia artificial que coordinan el trabajo entre personas y agentes, automatizan tareas y operan con supervisión humana.</p>
+</div>
+</a>
+<a class="card" href="catalogo.html#ia-robotica" aria-label="Ver IA y robótica">
+<small>CATÁLOGO</small>
+<div>
+<h3>IA y robótica</h3>
+<p>Investigación y desarrollo de robótica para llevar la inteligencia artificial a asistentes físicos que interactúen con las personas y su entorno.</p>
 </div>
 </a>
 <a class="card" href="servicios-digitales.html" aria-label="Ver Servicios digitales">
 <small>CATÁLOGO</small>
 <div>
 <h3>Servicios digitales</h3>
-<p>Soluciones a medida y soporte continuo.</p>
+<p>Diseño y desarrollo de sitios web, catálogos y comunicación visual a medida, con soporte para la operación digital.</p>
 </div>
 </a>
 </div>
@@ -188,6 +195,5 @@ footer{background:#06101b6e;border-top:1px solid #a2b7d139;padding:32px 0;color:
 <!-- deployment-sync: unified-header-2026-09-29 -->
 <!-- ADNEKO deployment sync: unified header -->
 <!-- deployment retry: header normalization -->
-<div style="position:fixed;bottom:18px;right:18px;z-index:50"><a href="/development-board.html" style="display:inline-block;padding:12px 18px;background:#102b48;color:#fff;border:1px solid #9ab9db;border-radius:8px;text-decoration:none;font:600 13px Arial,sans-serif;box-shadow:0 6px 22px #0008">Development Board</a></div>
 </body>
 </html>
