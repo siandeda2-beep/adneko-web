@@ -8,7 +8,9 @@
   <meta name="description" content="AppOS: aplicación propia y personalizada para empresas, operada sobre infraestructura ADNEKO.">
   <style>
     :root{font-family:Arial,Helvetica,sans-serif;color:#eef3fb;background:#07101e;scroll-behavior:smooth}*{box-sizing:border-box}body{margin:0;background:#07101e}a{color:inherit;text-decoration:none}.shell{max-width:1380px;margin:auto;padding-inline:clamp(22px,5vw,78px)}header{background:#07101eea;border-bottom:1px solid #9fb5d139}.nav{height:78px;display:flex;justify-content:space-between;align-items:center}.brand{font-size:17px;letter-spacing:.22em}.links{display:flex;gap:28px;align-items:center;color:#cbd4e6;font-size:13px;letter-spacing:.06em}.nav-cta,.btn{border:1px solid #c0cde480;padding:12px 18px}.hero{padding:105px 0 90px;min-height:570px;display:flex;align-items:center}.eyebrow,.label{font-size:11px;letter-spacing:.22em;color:#b9cbed}.hero h1{font-size:clamp(55px,9vw,125px);line-height:.9;letter-spacing:-.08em;font-weight:300;max-width:900px;margin:28px 0}.hero p{max-width:650px;font-size:20px;line-height:1.55;color:#dbe5f4;font-weight:300}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.primary{background:#d9e5f7;color:#091421;border-color:#d9e5f7}.demo-box{background:#091827b8;border:1px solid #a8c1e453;backdrop-filter:blur(7px);color:#eef3fb;transition:background .2s}.demo-box:hover{background:#18304ae8}.panel{background:#071827b8;border:1px solid #b1c9e456;backdrop-filter:blur(7px);padding:clamp(26px,4vw,52px);margin-bottom:16px}.panel h2{font-weight:300;font-size:clamp(32px,4vw,56px);letter-spacing:-.055em;margin:12px 0 20px}.panel p{color:#c8d5e6;font-size:17px;line-height:1.7;max-width:850px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.item{min-height:190px}.item h3{font-size:25px;font-weight:300;margin:14px 0 10px}.item p{font-size:15px;margin:0}.price{font-size:30px;color:#f4f7fc;margin-top:25px}.muted{font-size:13px!important;color:#aebed3!important}footer{margin-top:75px;background:#06101bb9;border-top:1px solid #a2b7d139;padding:30px 0;color:#abb9cf;font-size:13px}@media(max-width:700px){.links{gap:12px}.grid{grid-template-columns:1fr}.hero{padding-top:75px}.hero h1{font-size:clamp(48px,12vw,64px)}.panel p{font-size:16px}}
-  body{background-image:linear-gradient(#030817a3,#030817df),url('software-saas-fondo-interno.png');background-position:center;background-size:cover;background-attachment:fixed;background-repeat:no-repeat}@media(max-width:700px){body{background-attachment:scroll}}</style>
+  body{background-image:linear-gradient(#030817a3,#030817df),url('software-saas-fondo-interno.png');background-position:center;background-size:cover;background-attachment:fixed;background-repeat:no-repeat}@media(max-width:700px){body{background-attachment:scroll}}
+  .app-plan h3{font-size:25px;font-weight:400;margin:0}.app-plan .app-total{margin:12px 0}.app-total strong{font-size:clamp(25px,4vw,36px);color:#f4f7fc}.app-plan dl{margin:0}.app-plan dl div{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid #a2b7d139}.app-plan dd{margin:0}.app-plan ul{padding-inline-start:1.3em;line-height:1.6;color:#dbe5f4}.app-plan li+li{margin-top:5px}
+  </style>
 <link rel="stylesheet" href="mobile-images.css"><script src="/adneko-header.js" defer></script>
 </head>
 <body>
@@ -18,10 +20,10 @@
       <div class="eyebrow">ADNEKO / SOLUCIONES DIGITALES</div>
       <h1>AppOS.</h1>
       <p>Una app propia, personalizada para cada negocio y operada sobre infraestructura ADNEKO.</p>
-      <div class="actions"><a class="btn" href="https://docs.google.com/document/d/1bwFzbHeykxs8sN2F_Khjsx4Keyu2-yVl/edit" target="_blank" rel="noopener noreferrer">Ver avance Fase 2 ↗</a>
+      <div class="actions">
         <a class="btn primary" href="mailto:adneko.alianzas@adneko.com?subject=AppOS">Solicitar AppOS</a>
         <a class="btn demo-box" href="https://appos.adneko.com/" target="_blank" rel="noopener">Ver ADNEKO APP OS</a>
-        <a class="btn" href="https://drive.google.com/file/d/12_ygAtP5vK6TQJi1HtExRxQDlXPMexsC/view?usp=drivesdk" target="_blank" rel="noopener">Ver documento APP OS</a>
+        
         <a class="btn" href="catalogo.html">Volver al catálogo</a>
       </div>
     </div></section>
@@ -33,7 +35,29 @@
         <article class="panel item"><div class="label">INFRAESTRUCTURA</div><h3>Operada por ADNEKO</h3><p>La solución funciona sobre la infraestructura de ADNEKO.</p></article>
         <article class="panel item"><div class="label">APLICACIÓN</div><h3>Adaptada a cada sector</h3><p>La app se configura según el negocio, sus servicios, procesos y necesidades.</p></article>
       </div>
-      <div class="panel"><div class="label">PRECIO COMERCIAL</div><h2>AppOS</h2><div class="price">US$599 / primer año</div><p class="muted">Renovación: US$499 / año.</p></div>
+      <section aria-labelledby="planes-appos">
+      <h2 id="planes-appos">Planes de App OS</h2>
+      <div class="grid">
+        <article class="panel app-plan">
+          <h3>Año 1</h3>
+          <p class="app-total"><strong>US$449 IVI</strong> · Pago único</p>
+          <dl><div><dt>Base sin IVA</dt><dd>US$397.35</dd></div><div><dt>IVA 13%</dt><dd>US$51.65</dd></div></dl>
+          <h4>Incluye</h4>
+          <ul><li>App propia: Booking, Comercio o Gastronomía</li><li>Personalización inicial de marca y negocio</li><li>Preparación para Android y iPhone</li><li>Google Play Store · registro incluido</li><li>Apple Developer · primer año incluido</li><li>Ficha, envío y seguimiento en ambas tiendas</li><li>Subdominio y configuración del administrador</li><li>Configuración inicial de una pasarela de pago compatible</li><li>Soporte técnico</li></ul>
+        </article>
+        <article class="panel app-plan">
+          <h3>Año 2 en adelante</h3>
+          <p class="app-total"><strong>US$399 IVI</strong> · Pago único anual</p>
+          <dl><div><dt>Base sin IVA</dt><dd>US$353.10</dd></div><div><dt>IVA 13%</dt><dd>US$45.90</dd></div></dl>
+          <h4>Incluye</h4>
+          <ul><li>Renovación anual de Apple Developer</li><li>Subdominio y continuidad técnica</li><li>Mantenimiento operativo</li><li>Soporte técnico</li></ul>
+        </article>
+      </div>
+      <div class="grid">
+        <article class="panel item"><div class="label">GOOGLE PLAY</div><h3>Un único registro</h3><p>La cuenta de Google Play Console se registra a nombre del cliente. Su pago de registro se realiza una sola vez y queda incluido en el Año 1. ADNEKO acompaña la creación, configuración y publicación de la aplicación.</p></article>
+        <article class="panel item"><div class="label">APPLE APP STORE</div><h3>Renovación anual</h3><p>La cuenta de Apple Developer también queda a nombre del cliente. El primer año está incluido en el plan inicial y su renovación queda incluida dentro del pago anual desde el Año 2. ADNEKO acompaña todo el proceso de registro y publicación.</p></article>
+      </div>
+      </section>
     </section>
   </main>
   <footer><div class="shell">© <span id="year"></span> ADNEKO · Soluciones digitales · AppOS</div></footer>

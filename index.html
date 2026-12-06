@@ -26,8 +26,12 @@ header{background:#07101eea;border-bottom:1px solid #9fb5d139;position:relative;
 .hero-content{position:relative;padding-top:54px;padding-bottom:70px}
 .eyebrow,.section-label{font-size:11px;letter-spacing:.28em;color:#bccae6;font-weight:500}
 .hero-line{width:min(570px,85%);height:1px;background:#bbc9ed9c}
-.hero h1{font-size:clamp(26px,3vw,43px);line-height:1.18;letter-spacing:-.04em;font-weight:300;max-width:610px;margin:25px 0 10px}
-.hero p{font-size:17px;line-height:1.6;font-weight:300;max-width:600px;color:#e3e9f4}
+.hero-wordmark{position:relative;width:clamp(160px,23vw,265px);aspect-ratio:100/15;overflow:hidden;margin-top:22px}
+.hero-wordmark img{position:absolute;inset:0 auto auto 0;width:100%;height:auto;transform:translateY(-66%)}
+.hero-wordmark.welcome-wordmark{display:block;margin-top:12px}
+.hero-wordmark+h1{margin-top:13px}
+.hero h1{font-size:clamp(22px,2.4vw,34px);line-height:1.18;letter-spacing:-.04em;font-weight:300;max-width:610px;margin:25px 0 10px}
+.hero p{font-size:14px;line-height:1.6;font-weight:300;max-width:600px;color:#e3e9f4}
 .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 .btn{display:inline-block;border:1px solid #c7d4e17a;padding:15px 21px;font-size:12px;letter-spacing:.06em}
 .primary{background:#d9e5f7;color:#091421;border-color:#d9e5f7}
@@ -43,8 +47,9 @@ header{background:#07101eea;border-bottom:1px solid #9fb5d139;position:relative;
 .catalog-head h2:after,.closing h2:after{content:"";position:absolute;inset:-8px -14px;background:radial-gradient(ellipse at center,#65d8ff32 0%,#65d8ff12 42%,transparent 72%);z-index:-1;animation:labelGlow 4.2s .6s ease-in-out infinite;pointer-events:none}
 @keyframes welcomeSheen{0%,58%,100%{background-position:100% 0}72%{background-position:0 0}88%{background-position:-100% 0}}
 @keyframes welcomeGlow{0%,58%,100%{opacity:.15;transform:scale(.99)}72%{opacity:.72;transform:scale(1.015)}88%{opacity:.18;transform:scale(1)}}@keyframes labelSheen{0%,48%,100%{background-position:100% 0}68%{background-position:0 0}82%{background-position:-100% 0}}@keyframes labelGlow{0%,48%,100%{opacity:.15}68%{opacity:1}82%{opacity:.2}}
-.intro-copy{font-size:18px;line-height:1.72;font-weight:300;color:#d0d9e8}
-.intro-copy p{margin:0 0 25px}
+.intro-copy{font-size:14px;line-height:1.72;font-weight:300;color:#d0d9e8}
+.intro-copy p{margin:0}
+.intro-copy p+p{margin-top:8px}
 .intro-copy strong{font-weight:400;color:#fff}
 .location{color:#b9cbed;font-size:14px;line-height:1.5;max-width:280px;margin-top:28px}
 .founders{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:-55px;margin-bottom:70px}
@@ -53,7 +58,7 @@ header{background:#07101eea;border-bottom:1px solid #9fb5d139;position:relative;
 .founder p{color:#c8d5e6;line-height:1.6;font-size:15px;margin:0;max-width:560px}
 .catalog-head{background:linear-gradient(90deg,#06101b7a,#06101b2d);backdrop-filter:blur(4px);border:1px solid transparent;padding:30px 36px;margin-bottom:28px;display:flex;justify-content:space-between;align-items:end;gap:30px;position:relative;isolation:isolate;overflow:hidden}.catalog-head:before{content:"";position:absolute;inset:0;padding:.35px;background:conic-gradient(from var(--edge-angle,0deg),#24394b 0 70%,#4d8fb2 78%,#8ee7ff 84%,#fff 87%,#54d5ff 90%,#467995 95%,#24394b 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;z-index:2;filter:drop-shadow(0 0 .6px #63d9ff33);animation:edgeSweep 5.8s linear infinite}
 .catalog-head p{max-width:330px;color:#d0d9e8;line-height:1.6}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .card{min-height:255px;background:#06101b38;border:1px solid transparent;backdrop-filter:blur(5px);padding:30px;display:flex;flex-direction:column;justify-content:space-between;position:relative;isolation:isolate;overflow:hidden;transition:background .25s ease,transform .25s ease,box-shadow .25s ease}
 .card:before{content:"";position:absolute;inset:0;padding:.35px;background:conic-gradient(from var(--edge-angle,0deg),#24394b 0 70%,#4d8fb2 78%,#8ee7ff 84%,#ffffff 87%,#54d5ff 90%,#467995 95%,#24394b 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;z-index:2;filter:drop-shadow(0 0 .6px #63d9ff33);animation:edgeSweep 5.8s linear infinite}
 .card:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,#b9ecff0a 49%,transparent 63%);transform:translateX(-120%);transition:transform .8s ease;pointer-events:none;z-index:-1}
@@ -85,7 +90,6 @@ footer{background:#06101b6e;border-top:1px solid #a2b7d139;padding:32px 0;color:
 }
 @media(max-width:560px){.hero{min-height:610px}
 .hero-content{padding-top:40px}
-.hero p{font-size:16px}
 .section{padding-block:75px}
 .grid{grid-template-columns:1fr}
 .wide{grid-column:auto}
@@ -106,8 +110,9 @@ footer{background:#06101b6e;border-top:1px solid #a2b7d139;padding:32px 0;color:
 <div class="eyebrow">Arquitecturas para la próxima evolución</div>
 <div class="hero-line">
 </div>
-<h1>Una empresa AI-native que transforma inteligencia en sistemas, agentes y operaciones reales.</h1>
-<p>ADNEKO nace y opera desde la inteligencia artificial. Diseñamos arquitecturas AI-native, sistemas inteligentes y agénticos, ecosistemas digitales y tecnología industrial orientados a transformar la inteligencia en capacidades operativas reales. Desarrollamos tecnologías que integran razonamiento, automatización, coordinación y ejecución, preparadas para evolucionar hacia mayores niveles de autonomía.</p>
+<div class="hero-wordmark"><img src="adneko-logo-cromado.png" alt="ADNEKO" width="1254" height="1254" fetchpriority="high"></div>
+<h1>Somos una Startup AI-native que desarrolla sistemas y agentes de IA para operaciones reales.</h1>
+<p>Desarrollamos soluciones web, SaaS, apps y ecosistemas digitales para microempresas, empresarios, profesionales y grupos. Trabajamos en tres áreas: sistemas avanzados de inteligencia y autonomía, inteligencia aplicada y software empresarial, y software e integración industrial.</p>
 <div class="actions">
 <a class="btn primary" href="catalogo.html">Explorar catálogo</a>
 <a class="btn" href="como-opera-adneko.html">Conocer ADNEKO</a>
@@ -116,74 +121,51 @@ footer{background:#06101b6e;border-top:1px solid #a2b7d139;padding:32px 0;color:
 </section>
 <section class="shell section intro" id="nosotros">
 <div>
-<div class="section-label">ADNEKO</div>
-<h2>Bienvenido a ADNEKO.</h2>
+<h2>Bienvenido a <span class="hero-wordmark welcome-wordmark"><img src="adneko-logo-cromado.png" alt="ADNEKO" width="1254" height="1254" loading="lazy"></span></h2>
 </div>
 <div class="intro-copy">
-<p><strong>ADNEKO es una empresa tecnológica AI-native.</strong></p>
-<p>La inteligencia artificial no es una herramienta añadida a nuestros productos: forma parte de nuestra arquitectura y de nuestra forma de diseñar, desarrollar, analizar, decidir y operar.</p>
-<p>Desde esta base, ADNEKO diseña y desarrolla Autonomous Agents &amp; Companies, Ecosystem Apps, Ecosistemas Web Territoriales Digitales, Magazine OS, soluciones SaaS App &amp; Web, Sistemas Inteligentes Avanzados, hardware industrial, Visual Systems y Soluciones Digitales.</p>
-<p>Nuestros sistemas pueden operar de forma independiente o integrarse dentro de arquitecturas más amplias, compartiendo inteligencia, contexto, automatización y capacidades agénticas.</p>
-<p>Esta arquitectura permite desarrollar sistemas que no se limitan a procesar información o responder instrucciones, sino que avanzan progresivamente hacia la planificación de acciones, la ejecución de tareas, la evaluación de resultados y la continuidad operativa bajo mecanismos de control y supervisión.</p>
-<p>Transformamos inteligencia en sistemas, productos y ecosistemas reales que conectan personas, profesionales, empresas y organizaciones, y permiten avanzar hacia nuevos modelos digitales, inteligentes y autónomos.</p>
+<p><strong>ADNEKO es una Startup tecnológica AI-native.</strong></p>
+<p>La inteligencia artificial forma parte de cómo diseñamos y operamos. Desarrollamos soluciones web, SaaS, apps y ecosistemas digitales para microempresas, empresarios, profesionales y grupos.</p>
+<p>Nuestras tres áreas de trabajo son sistemas avanzados de inteligencia y autonomía, inteligencia aplicada y software empresarial, y software e integración industrial. Los sistemas pueden funcionar por separado o integrarse para coordinar y automatizar tareas con supervisión humana.</p>
 </div>
 </section>
 <section class="shell section catalog" id="catalogo">
 <div class="catalog-head">
 <div>
 <div class="section-label">Portafolio</div>
-<h2>Sistemas · Soluciones<br>Edge Hardware · Ecosistemas</h2>
+<h2>Sistemas y soluciones</h2>
 </div>
-<p>Una arquitectura de productos conectados para operaciones, territorios y nuevas empresas inteligentes.</p>
+<p>Explore nuestras soluciones de software, ecosistemas territoriales, plataformas editoriales, inteligencia artificial y robótica.</p>
 </div>
 <div class="grid">
-<a class="card wide" href="software-saas.html" aria-label="Ver Software y SaaS">
-<small>CATÁLOGO</small>
+<a class="card" href="software-saas.html" aria-label="Ver Software y SaaS">
 <div>
 <h3>Software &amp; SaaS</h3>
-<p>Aplicaciones para operar y crecer.</p>
+<p>Soluciones web, SaaS y apps para gestionar reservas, atender clientes y organizar la operación de su negocio.</p>
 </div>
 </a>
-<a class="card" href="ecosistemas-territoriales.html" aria-label="Ver Ecosistemas territoriales">
-<small>CATÁLOGO</small>
+<a class="card" href="ecosistemas-territoriales.html" aria-label="Ver ecosistemas territoriales">
 <div>
 <h3>Ecosistemas territoriales</h3>
-<p>Infraestructura digital para sectores y regiones.</p>
+<p>Plataformas web y apps que conectan sectores, comunidades y actividad económica regional.</p>
 </div>
 </a>
-<a class="card" href="magazine-os.html" aria-label="Ver Magazine OS">
-<small>CATÁLOGO</small>
+<a class="card" href="magazine-os.html" aria-label="Ver Magazine OS y Magazine del Sur">
 <div>
-<h3>Magazine OS</h3>
-<p>Plataformas editoriales digitales.</p>
+<h3>Magazine OS y Magazine del Sur</h3>
+<p>Tecnología editorial para publicar y gestionar medios digitales, con una aplicación para la Región Sur.</p>
 </div>
 </a>
 <a class="card" href="inteligencia-autonomia.html" aria-label="Ver Inteligencia y autonomía">
-<small>CATÁLOGO</small>
 <div>
 <h3>Inteligencia &amp; autonomía</h3>
-<p>Sistemas y componentes de IA para operaciones reales.</p>
+<p>Sistemas de inteligencia artificial que coordinan el trabajo entre personas y agentes, automatizan tareas y operan con supervisión humana.</p>
 </div>
 </a>
-<a class="card" href="edge-industria.html" aria-label="Ver Edge e industria">
-<small>CATÁLOGO</small>
+<a class="card" href="catalogo.html#ia-robotica" aria-label="Ver IA y robótica">
 <div>
-<h3>Edge &amp; industria</h3>
-<p>Sistemas industriales y hardware IA nativo.</p>
-</div>
-</a>
-<a class="card" href="visual-systems.html" aria-label="Ver Visual Systems">
-<small>CATÁLOGO</small>
-<div>
-<h3>Visual Systems</h3>
-<p>Tecnología visual de fabricantes internacionales.</p>
-</div>
-</a>
-<a class="card" href="servicios-digitales.html" aria-label="Ver Servicios digitales">
-<small>CATÁLOGO</small>
-<div>
-<h3>Servicios digitales</h3>
-<p>Soluciones a medida y soporte continuo.</p>
+<h3>IA y robótica</h3>
+<p>Investigación y desarrollo de robótica para llevar la inteligencia artificial a asistentes físicos que interactúen con las personas y su entorno.</p>
 </div>
 </a>
 </div>
@@ -193,7 +175,7 @@ footer{background:#06101b6e;border-top:1px solid #a2b7d139;padding:32px 0;color:
 <div>
 <div class="section-label">Hablemos de su proyecto</div>
 <h2>La próxima evolución empieza aquí.</h2>
-<p>Conversemos sobre su organización, producto o ecosistema.</p>
+<p>Conversemos sobre su proyecto en cualquiera de nuestras tres líneas de trabajo: sistemas avanzados de inteligencia y autonomía, inteligencia aplicada y software empresarial, y software e integración industrial.</p>
 </div>
 <div class="closing-actions">
 <img class="closing-logo" src="adneko-logo-contacto-nuevo.webp" alt="ADNEKO">
@@ -216,6 +198,5 @@ footer{background:#06101b6e;border-top:1px solid #a2b7d139;padding:32px 0;color:
 <!-- deployment-sync: unified-header-2026-09-29 -->
 <!-- ADNEKO deployment sync: unified header -->
 <!-- deployment retry: header normalization -->
-<div style="position:fixed;bottom:18px;right:18px;z-index:50"><a href="/development-board.html" style="display:inline-block;padding:12px 18px;background:#102b48;color:#fff;border:1px solid #9ab9db;border-radius:8px;text-decoration:none;font:600 13px Arial,sans-serif;box-shadow:0 6px 22px #0008">Development Board</a></div>
 </body>
 </html>

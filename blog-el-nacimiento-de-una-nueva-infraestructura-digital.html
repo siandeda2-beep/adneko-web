@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Estamos entrando en una nueva era: cuando el software deja de ser una herramienta y se convierte en infraestructura. — ADNEKO</title>
+<meta name="description" content="Qué cambia cuando empresas, plataformas y territorios dependen de capacidades digitales compartidas para operar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0c0c0d;
+    --bg-panel: #19191b;
+    --line: rgba(255,255,255,0.09);
+    --chrome: #cfcdc6;
+    --warm: #d8c9a3;
+    --warm-glow: rgba(216,201,163,0.55);
+    --text: #ececec;
+    --text-muted: #97969b;
+    --text-faint: #616166;
+    color-scheme: dark;
+  }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+    --bg: #0c0c0d; --bg-panel: #19191b; --text: #ececec; --text-muted: #97969b;
+  } }
+  :root[data-theme="dark"] {
+    --bg: #0c0c0d; --bg-panel: #19191b; --text: #ececec; --text-muted: #97969b;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background-color: var(--bg);
+    background-image:
+      linear-gradient(180deg, rgba(12,12,13,0.94), rgba(12,12,13,0.97) 40%, var(--bg) 78%),
+      url('blog-articulo-inteligencia-artificial-fondo.webp');
+    background-size: cover;
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: 'IBM Plex Sans', system-ui, sans-serif;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.65;
+  }
+  a { color: var(--warm); text-decoration-color: rgba(216,201,163,0.4); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--warm); }
+
+  .hero { position: relative; padding: 72px 24px 56px; }
+  .hero-inner { position: relative; max-width: 660px; margin: 0 auto; }
+  .brandline {
+    display: flex; align-items: center; gap: 12px;
+    font-size: 13px; color: var(--text-muted); margin-bottom: 44px;
+  }
+  .brandline img.logo-mark { height: 30px; width: auto; display: block; }
+  .logo-word { font-family: 'Space Grotesk', sans-serif; font-weight: 600; letter-spacing: .18em; color: var(--text); }
+  h1.title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: clamp(30px, 5.4vw, 44px);
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+    margin: 0 0 20px;
+  }
+  .subtitle {
+    font-size: 18px;
+    color: var(--text-muted);
+    max-width: 46ch;
+    margin: 0 0 28px;
+  }
+  .meta {
+    font-size: 13px; color: var(--text-faint);
+    padding-top: 22px; border-top: 1px solid var(--line);
+  }
+
+  .article { max-width: 660px; margin: 0 auto; padding: 24px 24px 100px; position: relative; }
+  .article h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 1.3;
+    margin: 56px 0 18px;
+    letter-spacing: -0.005em;
+  }
+  .article h2:first-child { margin-top: 0; }
+  .article p { font-size: 17px; color: var(--text); margin: 0 0 18px; max-width: 62ch; }
+
+  .panel {
+    background: var(--bg-panel);
+    border: 1px solid var(--line);
+    border-left: 2px solid var(--chrome);
+    border-radius: 4px;
+    padding: 22px 24px;
+    margin: 32px 0;
+  }
+  .panel .label { font-size: 13px; font-weight: 600; color: var(--warm); margin: 0 0 8px; }
+  .panel p { margin: 0; font-size: 16px; color: var(--text); }
+  .panel p + p { margin-top: 10px; }
+
+  .conclusion {
+    background: linear-gradient(160deg, rgba(216,201,163,0.10), rgba(25,25,27,0.5));
+    border: 1px solid rgba(216,201,163,0.30);
+  }
+
+  ul.plain { margin: 0 0 20px; padding: 0; list-style: none; }
+  ul.plain li {
+    position: relative; padding-left: 22px; margin-bottom: 12px;
+    font-size: 16.5px; color: var(--text);
+  }
+  ul.plain li::before {
+    content: ''; position: absolute; left: 0; top: 9px;
+    width: 6px; height: 6px; border-radius: 1px;
+    background: var(--chrome);
+  }
+
+  .table-wrap { overflow-x: auto; margin: 28px 0; border: 1px solid var(--line); border-radius: 6px; }
+  table { border-collapse: collapse; width: 100%; min-width: 480px; font-size: 15px; }
+  th, td { text-align: left; padding: 13px 16px; vertical-align: top; }
+  thead th {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 500; font-size: 13px;
+    color: var(--text-muted);
+    background: var(--bg-panel);
+    border-bottom: 1px solid var(--line);
+  }
+  tbody td { border-bottom: 1px solid var(--line); color: var(--text); }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody td:first-child { color: var(--chrome); font-weight: 500; white-space: nowrap; }
+
+  .sources { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--line); }
+  .sources h2 { margin-top: 0; }
+  .sources ol { margin: 0; padding-left: 20px; color: var(--text-muted); font-size: 14.5px; }
+  .sources li { margin-bottom: 12px; }
+  .sources a { word-break: break-word; }
+
+  footer { border-top: 1px solid var(--line); padding: 40px 24px 60px; position: relative; }
+  .footer-inner { max-width: 660px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+  .footer-inner img.logo-mark { height: 26px; width: auto; display: block; opacity: 0.9; }
+  .footer-inner .tag { color: var(--text-faint); font-size: 13px; }
+
+  body {
+    background-image: linear-gradient(180deg, rgba(7,13,22,.9), rgba(7,13,22,.94)), url('blog-articulo-inteligencia-artificial-fondo.webp');
+    background-position: center top;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+  }
+  .site-header { position: sticky; top: 0; z-index: 20; background: rgba(7,16,30,.94); border-bottom: 1px solid rgba(159,181,209,.22); backdrop-filter: blur(12px); }
+  .site-nav { width: min(100%,1380px); min-height: 78px; margin: auto; padding-inline: clamp(22px,5vw,78px); display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .site-brand { color: #f2f5fc; text-decoration: none; font-family: Arial,Helvetica,sans-serif; font-size: 17px; letter-spacing: .22em; }
+  .site-links { display: flex; align-items: center; gap: 28px; font-family: Arial,Helvetica,sans-serif; font-size: 13px; letter-spacing: .06em; }
+  .site-links a { color: #cbd4e6; text-decoration: none; }
+  .site-links .nav-cta { border: 1px solid rgba(192,205,228,.5); padding: 11px 17px; }
+  .hero { text-align: center; padding-top: clamp(72px,10vw,130px); }
+  .hero-inner { max-width: 820px; }
+  .brandline { justify-content: center; margin-bottom: 42px; }
+  h1.title { font-size: clamp(38px,6.4vw,68px); max-width: 18ch; margin: 0 auto 28px; }
+  .subtitle { max-width: 58ch; margin: 0 auto 34px; line-height: 1.65; }
+  .meta { max-width: 620px; margin: 0 auto; letter-spacing: .08em; }
+
+  @media (max-width: 480px) {
+    .site-links a:not(.nav-cta) { display: none; }
+    body { background-size: 100% auto; background-attachment: scroll; background-repeat: repeat-y; }
+    .hero { padding: 52px 20px 40px; }
+    .article { padding: 16px 20px 80px; }
+  }
+</style>
+<script src="/adneko-header.js" defer></script>
+</head>
+<body>
+
+<adneko-header></adneko-header>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="brandline">
+      <span class="logo-word">ADNEKO</span>
+      <span>Análisis de ADNEKO</span>
+    </div>
+    <h1 class="title">Estamos entrando en una nueva era: cuando el software deja de ser una herramienta y se convierte en infraestructura.</h1>
+    <p class="subtitle">El nacimiento de una nueva infraestructura digital</p>
+    <div class="meta">DE ADNEKO BLOGGERS · NOVIEMBRE 2026</div>
+  </div>
+</header>
+
+<main class="article">
+
+<p>Un comercio puede cambiar el diseño de su página web y seguir atendiendo clientes durante el cambio. Si deja de funcionar el sistema que confirma qué pagos se hicieron, varias áreas necesitan otra forma de trabajar: ventas no puede confirmar pedidos, contabilidad pierde información para conciliar y atención al cliente tiene que explicar qué ocurrió. La diferencia está en lo que depende de ese sistema.</p>
+<p>El software se convierte en infraestructura cuando otros procesos pueden apoyarse en él para cumplir su función. Esa idea cambia el diseño y también la operación. Hace falta saber quién mantiene el servicio, qué pueden esperar sus usuarios y cómo continuar si deja de responder. Hoy esa distinción importa a empresas que conectan herramientas SaaS, a organizaciones que comparten información y a territorios que quieren coordinar servicios entre actores independientes.</p>
+
+<h2>Qué convierte un sistema en infraestructura</h2>
+<p>Una aplicación puede resolver una tarea de principio a fin para un solo equipo. Una infraestructura ofrece capacidades que otros equipos o sistemas pueden reutilizar. Por ejemplo, una empresa que incorpora una segunda aplicación puede aprovechar el mismo servicio de identidad para reconocer a sus empleados. Cuando una persona cambia de puesto, la empresa debe poder actualizar sus permisos de manera coherente en ambos sistemas.</p>
+<p>El Banco Mundial aplica este principio a la infraestructura pública digital y destaca tres ejemplos de capacidades compartidas: identidad, pagos e intercambio seguro de datos. Se trata de una referencia de escala pública. En una empresa o una red de comercios, la idea se puede aplicar a un ámbito menor, con reglas y responsables adecuados a ese contexto. <a href="#fuente-bm">[1]</a></p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Capacidad</th><th scope="col">Qué permite compartir</th><th scope="col">Qué hay que acordar</th></tr></thead><tbody>
+<tr><td>Identidad</td><td>Reconocer a una persona u organización en distintos servicios.</td><td>Quién administra sus permisos y puede revocarlos.</td></tr>
+<tr><td>Datos</td><td>Consultar un registro de referencia desde varias aplicaciones.</td><td>Quién puede corregirlo, qué campos circulan y con qué finalidad.</td></tr>
+<tr><td>Eventos</td><td>Avisar a otros servicios cuando cambia un estado.</td><td>Qué significa cada aviso y cómo manejar retrasos o duplicados.</td></tr>
+<tr><td>Operación</td><td>Apoyar varios procesos en un mismo servicio.</td><td>Qué nivel de servicio necesitan y cómo continuar durante una interrupción.</td></tr>
+</tbody></table></div>
+
+<h2>Un ejemplo en un territorio</h2>
+<p>Imaginemos que varios comercios de una región quieren aparecer en un directorio web, recibir consultas y publicar horarios. Al principio cada comercio comparte esos datos por su cuenta. Un cambio de teléfono obliga a corregir varias páginas. Algunas conservan el contacto viejo, aunque el negocio ya lo haya actualizado en otra aplicación.</p>
+<p>Una base compartida podría asignar un identificador a cada negocio y permitirle actualizar su ficha autorizada. El directorio consultaría esa información para mostrar datos vigentes. La aplicación de reservas consultaría los horarios donde esa función esté habilitada. Los datos de clientes seguirían sujetos a los permisos de cada negocio. Así, compartir el perfil público permite resolver un problema concreto sin dar a todos los participantes acceso a toda la operación de los demás.</p>
+<p>El diseño también debe responder quién valida que un negocio puede editar la ficha, quién recibe solicitudes de corrección y qué sucede si un comercio decide retirar sus datos. Si una sola organización concentra esas decisiones, las demás necesitan un procedimiento claro para revisar sus efectos. La infraestructura de un territorio incluye esos acuerdos de operación, además del código y los datos.</p>
+
+<h2>Interoperabilidad significa compartir un entendimiento</h2>
+<p>Dos aplicaciones pueden intercambiar mensajes sin interpretar del mismo modo lo que reciben. Si una avisa que una solicitud fue «confirmada», la otra necesita saber si se confirmó únicamente la recepción o si el negocio aceptó prestar el servicio. Esa diferencia determina si corresponde avisar al cliente, reservar capacidad o esperar una decisión.</p>
+<p>CloudEvents, un proyecto de la Cloud Native Computing Foundation, propone un formato común para describir eventos. Facilita el intercambio entre sistemas, mientras que el significado de los eventos del negocio se acuerda entre quienes los producen y consumen. La integración necesita ambas cosas y un mecanismo para cambiar esos acuerdos sin interrumpir a aplicaciones que aún utilizan una versión anterior. <a href="#fuente-cncf">[2]</a></p>
+
+<h2>La continuidad se diseña desde el punto de vista del usuario</h2>
+<p>Un directorio puede seguir mostrando la página inicial aunque el servicio que actualiza fichas haya fallado. Medir únicamente si la web responde deja sin observar la tarea de quien necesita publicar un cambio. La práctica de definir objetivos de nivel de servicio, descrita en la guía de ingeniería de confiabilidad de Google, ayuda a elegir indicadores que representen la experiencia de uso. En el directorio, uno podría medir qué proporción de cambios autorizados se refleja en la ficha pública dentro del tiempo acordado. <a href="#fuente-sre">[3]</a></p>
+<p>Una capacidad compartida permite corregir un problema para muchos usuarios a la vez. Una interrupción en esa misma capacidad también puede afectar a todos sus dependientes. Por eso conviene identificar qué información puede consultarse temporalmente en modo de solo lectura, qué operaciones requieren confirmación antes de continuar y cómo se reconcilian los cambios pendientes al restablecer el servicio. También importa poder exportar los registros necesarios y ensayar su recuperación.</p>
+
+<h2>La inteligencia artificial se apoya en esa base</h2>
+<p>Un asistente puede interpretar una consulta como «busco un instalador que atienda en mi distrito». La infraestructura debe ofrecer datos de cobertura vigentes, indicar de dónde provienen y controlar qué puede consultar el asistente. Si se le autoriza enviar una solicitud, el sistema que la recibe debe registrar lo ocurrido y devolver un resultado comprobable. Si falta evidencia para confirmar el envío, el asistente debe comunicar que sigue pendiente.</p>
+<p>Las reglas sobre permisos, procedencia y continuidad hacen posible incorporar nuevas herramientas sin delegarles toda la operación. Un modelo puede cambiar y el proceso seguir funcionando si se conservan las interfaces, las responsabilidades y las formas de verificar el resultado.</p>
+
+<h2>La perspectiva de ADNEKO</h2>
+<div class="panel conclusion"><p>En ADNEKO, esta idea conecta el trabajo en software empresarial, plataformas territoriales y sistemas inteligentes. Podemos empezar por una necesidad concreta, como publicar la información de un comercio, y diseñar esa capacidad para que otras aplicaciones la aprovechen cuando haga falta.</p><p>El alcance se amplía cuando existe una dependencia que vale la pena sostener. En ese momento la pregunta es qué otros servicios pueden apoyarse en esta capacidad, quién responde por ella y cómo seguirán funcionando si se interrumpe.</p></div>
+
+<div class="sources"><h2>Fuentes y notas</h2><ol>
+<li id="fuente-bm">Banco Mundial. Capacidades compartidas de identidad, pagos e intercambio seguro de datos. <a href="https://www.worldbank.org/en/results/2026/05/06/global-digital-public-infrastructure-program">Global Digital Public Infrastructure Program</a>.</li>
+<li id="fuente-cncf">Cloud Native Computing Foundation. Formato común para describir eventos entre sistemas. <a href="https://www.cncf.io/projects/cloudevents/">CloudEvents</a>.</li>
+<li id="fuente-sre">Google. Indicadores y objetivos de nivel de servicio. <a href="https://sre.google/sre-book/service-level-objectives/">Service Level Objectives</a>.</li>
+</ol></div>
+<p><a href="blog.html">Volver al blog</a></p>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span class="logo-word">ADNEKO</span>
+    <div class="tag">Ecosistemas, sistemas y motores inteligentes · adneko.com</div>
+  </div>
+</footer>
+
+</body>
+</html>
