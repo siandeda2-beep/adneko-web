@@ -1,44 +1,163 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#07101e">
-  <title>Quiénes somos | ADNEKO</title>
-  <meta name="description" content="Conozca ADNEKO, su visión, arquitectura y equipo fundador.">
-  <style>
-    :root{font-family:Arial,Helvetica,sans-serif;color:#eef3fb;background:#07101e}*{box-sizing:border-box}body{margin:0;min-height:100vh;background-image:linear-gradient(#030817a3,#030817df),url('quienes-somos-fondo-principal.png');background-position:center;background-size:cover;background-attachment:fixed;background-repeat:no-repeat}a{color:inherit;text-decoration:none}.shell{max-width:1380px;margin:auto;padding-inline:clamp(22px,5vw,78px)}header{background:#07101eea;border-bottom:1px solid #9fb5d139}.nav{min-height:78px;display:flex;justify-content:space-between;align-items:center}.brand{font-size:17px;letter-spacing:.22em}.links{display:flex;gap:28px;align-items:center;color:#cbd4e6;font-size:13px;letter-spacing:.06em}.nav-cta,.btn{border:1px solid #c0cde480;padding:12px 18px}.hero{padding:90px 0 70px}.hero-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,340px);gap:clamp(36px,6vw,90px);align-items:start}.hero-copy{padding-top:18px}.hero-logo{display:block;width:clamp(235px,24vw,340px);height:auto;justify-self:end;filter:drop-shadow(0 14px 30px #000b)}.eyebrow,.label{font-size:11px;letter-spacing:.2em;color:#b9cbed}.hero h1{font-size:clamp(22px,2.4vw,34px);line-height:1.18;letter-spacing:-.07em;font-weight:300;margin:25px 0;max-width:950px}.hero p{max-width:800px;font-size:14px;line-height:1.6;color:#dbe5f4;font-weight:300}.panel,.person{background:#06101b38;border:1px solid transparent;backdrop-filter:blur(5px);position:relative;isolation:isolate;overflow:hidden}.panel:before,.person:before{content:"";position:absolute;inset:0;padding:.35px;background:conic-gradient(from var(--edge-angle,0deg),#24394b 0 70%,#4d8fb2 78%,#8ee7ff 84%,#fff 87%,#54d5ff 90%,#467995 95%,#24394b 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;z-index:2;filter:drop-shadow(0 0 .6px #63d9ff33);animation:edgeSweep 5.8s linear infinite}.panel{padding:clamp(26px,4vw,55px);margin-bottom:16px}.panel h2{font-weight:300;font-size:clamp(28px,3vw,44px);letter-spacing:-.055em;margin:12px 0 20px}.panel p,.person p{color:#c8d5e6;font-size:14px;line-height:1.7;max-width:980px}
-    .panel p{margin:0}.panel p+p{margin-top:8px}.people{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.person{padding:clamp(25px,3vw,42px)}.person-head{display:flex;align-items:center;gap:18px;margin:15px 0 20px}.person-photo{display:block;width:92px;height:92px;flex:0 0 92px;border-radius:50%;overflow:hidden;border:1px solid #a9c8ef99;background:#07101e;box-shadow:0 0 24px #147be442}.person-photo img{display:block;width:100%;height:auto;transform:translateY(-18px)}.person h3{font-size:clamp(25px,3vw,38px);font-weight:300;letter-spacing:-.045em;margin:0}.back{margin:30px 0 85px}.btn{display:inline-block;color:#eef3fb}.btn:hover{background:#24415ccf}footer{border-top:1px solid #a2b7d139;background:#06101bb9;padding:24px 0;color:#abb9cf;font-size:13px}.footer-content{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}.footer-contact{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.footer-contact a:hover{color:#fff}@media(max-width:900px){.hero-layout{grid-template-columns:minmax(0,1fr) minmax(180px,240px);gap:32px}.hero-logo{width:clamp(180px,25vw,240px)}}@media(max-width:650px){body{background-attachment:scroll}.links{gap:14px}.people{grid-template-columns:1fr}.hero{padding-top:55px}.hero-layout{grid-template-columns:1fr}.hero-copy{padding-top:0}.hero-logo{grid-row:1;width:min(235px,64vw);justify-self:end;margin-bottom:12px}}
-  @property --edge-angle{syntax:"<angle>";initial-value:0deg;inherits:false}@keyframes edgeSweep{to{--edge-angle:360deg}}@media(prefers-reduced-motion:reduce){.panel:before,.person:before{animation:none!important}}.ai-native{text-align:center;padding:42px 20px 20px}.ai-native h3{margin:0 0 22px;color:#fff;font-size:clamp(23px,2vw,30px);font-weight:300;letter-spacing:-.035em}.neko-photo{display:block;width:118px;height:118px;margin:0 auto 18px;border-radius:50%;overflow:hidden;border:1px solid #a9c8ef99;background:#07101e;box-shadow:0 0 24px #147be442}.neko-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 18%}.neko-role{color:#fff;font-size:14px;letter-spacing:.08em;text-transform:uppercase}#vision{scroll-margin-top:20px}
-#vision h3{margin:28px 0 10px;color:#a9e5ff;font-weight:400;font-size:clamp(20px,2vw,26px);line-height:1.25}
-#vision p{font-size:16px;max-width:86ch}
-.vision-back{display:inline-block;position:relative;margin-top:25px;color:#a9e5ff;line-height:1.5}
-.vision-back:hover{text-decoration:underline}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07101e">
+<title>Quiénes somos | ADNEKO</title>
+<meta name="description" content="Desde Pérez Zeledón, Costa Rica, desarrollamos soluciones digitales y automatización con IA para microempresas e ingeniería de hardware para la industria.">
+<script src="/adneko-header.js?v=menu-catalogo" defer></script>
+<style>
+:root{color-scheme:dark;--ink:#f4f7fc;--muted:#becde0;--accent:#88dcff;--rule:#26394c}
+*{box-sizing:border-box}
+body{margin:0;background:#07101e;color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif}
+.shell{width:min(89%,1224px);margin:auto}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-weight:400;line-height:1.08;letter-spacing:-.045em;text-wrap:balance}
+p{color:var(--muted);text-wrap:pretty}
+h2{font-size:clamp(34px,3.7vw,56px)}
+.kicker{display:flex;align-items:center;gap:14px;color:var(--accent);font-size:11px;letter-spacing:.2em;font-weight:600;text-transform:uppercase;line-height:1.5}
+.kicker:before{content:"";width:32px;height:1px;background:currentColor}
+.hero{position:relative;isolation:isolate;background:#081321;overflow:hidden;border-bottom:1px solid var(--rule)}
+.hero>img,.hero:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 32%;z-index:-2}
+.hero:after{content:"";z-index:-1;background:linear-gradient(90deg,#040c19fa 0%,#06101ee6 27%,#07101e80 54%,transparent 75%),linear-gradient(0deg,#07101e9c,transparent 38%)}
+.hero .shell{padding-block:clamp(76px,8vw,126px)}
+h1{font-size:clamp(54px,6.2vw,92px);letter-spacing:-.06em;margin:26px 0}
+.hero p{max-width: min(49%,570px);color:#e0ebf9;font-size:clamp(18px,1.55vw,22px);line-height:1.52}
+.action{display:inline-flex;align-items:center;gap:24px;background:var(--accent);color:#031325;font-size:15px;padding:13px 22px;border-radius:4px;font-weight:600;transition:background .2s}
+.action:hover{background:white}
+.hero .action{margin-top:32px}
+.areas,.team{padding-block:clamp(58px,6vw,90px)}
+.areas h2,.team h2,.future h2{margin-top:18px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:46px}
+.division{display:flex;flex-direction:column;align-items:flex-start;padding:4px clamp(18px,3vw,50px)}
+.division:first-child{padding-left:0}
+.division:last-child{padding-right:0}
+.division+.division{border-left:1px solid var(--rule)}
+svg{stroke:var(--accent);stroke-width:1.45;fill:none;stroke-linecap:round;stroke-linejoin:round;width:46px;height:46px}
+.division h3{font-size:clamp(25px,2.25vw,34px);margin:24px 0 16px}
+.division p{margin-bottom:24px}
+.link{display:inline-flex;align-items:center;gap:12px;font-size:15px;color:var(--accent);margin-top:auto}
+.link:hover{text-decoration:underline;text-underline-offset:5px}
+.link span{font-size:20px}
+.future{background:linear-gradient(110deg,#101e30,#0b1524 65%);border-block:1px solid var(--rule)}
+.future .shell{display:grid;grid-template-columns:1fr 30%;gap:8%;align-items:center}
+.future-copy{padding-block:clamp(48px,5vw,80px)}
+.future p{font-size:clamp(17px,1.45vw,21px);margin-top:22px;max-width:65ch}
+.future img{width:min(100%,320px);justify-self:center;mask-image:radial-gradient(ellipse closest-side,#000 60%,transparent 100%)}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:32px}
+.person{display:flex;align-items:center;gap:clamp(16px,2vw,34px);border-top:1px solid var(--rule);padding-top:32px}
+.person img{width:clamp(100px,10vw,145px);aspect-ratio:1;object-fit:cover;object-position:center 42%;border-radius:50%;mix-blend-mode:screen}
+.person h3{font-size:clamp(24px,2.3vw,34px);margin-bottom:9px}
+.person p{font-size:15px}
+.contact{display:flex;align-items:center;gap:28px;justify-content:space-between;border-top:1px solid var(--rule);padding-block:44px}
+.contact h2{font-size:clamp(28px,3vw,44px)}
+footer{background:#050c17;font-size:14px;color:var(--muted)}
+.footer-contact{display:flex;gap:16px;flex-wrap:wrap;padding-block:26px}
+footer a:hover{color:white}
+@media(min-width:1750px){.hero .shell{min-height:34vw;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}}
+@media(max-width:940px){
+.grid{grid-template-columns:1fr;margin-top:28px}
+.division,.division:first-child,.division:last-child{display:grid;grid-template-columns:54px 1fr;gap:10px 24px;padding:28px 0;border:0;border-top:1px solid var(--rule)}
+.division svg{grid-row:1/4}
+.division h3,.division p{margin:0}
+.division .link{justify-self:start}
+.areas{padding-bottom:30px}
+.hero p{max-width:54%}
+.people{gap:16px}
+.person img{width:88px}
+}
+@media(max-width:700px){
+.hero>img{height:260px;object-position:80% 30%}
+.hero:after{background:linear-gradient(0deg,#07101e calc(100% - 258px),transparent calc(100% - 115px))}
+.hero .shell{padding:212px 0 50px}
+.hero p{max-width:100%;font-size:17px}
+h1{font-size:clamp(40px,11vw,60px);margin:18px 0}
+.kicker{letter-spacing:.13em;font-size:10px}
+.future .shell{display:block;position:relative}
+.future img{width:84px;position:absolute;right:0;top:20px}
+.future h2{margin-top:42px}
+.people{grid-template-columns:1fr}
+.person{padding-top:20px}
+.contact,.footer-contact{align-items:flex-start;flex-direction:column}
+.footer-contact{gap:6px}
+.footer-contact [aria-hidden]{display:none}
+.division,.division:first-child,.division:last-child{grid-template-columns:36px 1fr;column-gap:14px}
+.division p,.division .link{grid-column:1/-1}
+.division svg{grid-row:1;width:32px;height:32px}
+.division h3{align-self:center}
+}
 </style>
-<link rel="stylesheet" href="mobile-images.css"><script src="/adneko-header.js?v=menu-catalogo" defer></script>
 </head>
 <body>
-  <adneko-header></adneko-header>
-  <main>
-    <section class="shell hero"><div class="hero-layout"><div class="hero-copy"><div class="eyebrow">ADNEKO / QUIÉNES SOMOS</div><h1>Nuestra visión empresarial</h1><p>Somos una empresa tecnológica de Pérez Zeledón, Costa Rica. La inteligencia artificial forma parte de nuestro trabajo desde el inicio.</p><p>Nuestra visión abarca la digitalización de los pequeños negocios, la automatización de las microempresas y el desarrollo de ingeniería para la industria y la robótica.</p></div><img class="hero-logo" src="adneko-logo-cromado.png" alt="ADNEKO"></div></section>
-    <section class="shell"><div class="panel" id="vision">
-<div class="label">NUESTRA VISIÓN</div>
-<h2>Para quién desarrollamos tecnología</h2>
-<p>Ayudamos a las microempresas a gestionar su actividad comercial y automatizar el trabajo diario. Para los fabricantes e integradores industriales, desarrollamos la ingeniería de equipos de cómputo y control.</p>
-<h3>Soluciones digitales para pequeños negocios y medios locales</h3>
-<p>Desarrollamos apps y plataformas web para que las microempresas, los comercios, los restaurantes y los profesionales puedan ofrecer sus productos y servicios, atender consultas y gestionar ventas, pedidos y reservas.</p>
-<p>Nuestros ecosistemas digitales reúnen a los negocios de una región para que las personas puedan descubrir la oferta local y contactar con cada empresa. También desarrollamos herramientas editoriales para que los medios locales gestionen y publiquen sus contenidos.</p>
-<h3>Automatización de microempresas con IA</h3>
-<p>Desarrollamos sistemas para que una microempresa pueda automatizar su operación paso a paso. Cada sistema cumple una función concreta y puede utilizarse por separado. Al conectarlos, el negocio puede coordinar un proceso completo, desde recibir una solicitud y organizar las tareas hasta comprobar el resultado. Las personas conservan el control de las decisiones importantes.</p>
-<p>Un comercio, por ejemplo, puede darse a conocer en un ecosistema digital y recibir pedidos en su app. Nuestro objetivo es que pueda automatizar el seguimiento de esos pedidos, coordinar las entregas y mantener informados a sus clientes.</p>
-<h3>Ingeniería de hardware para fabricantes e integradores</h3>
-<p>Diseñamos equipos de cómputo, supervisión y control para entornos industriales. Definimos la arquitectura, seleccionamos los componentes y documentamos el montaje y las pruebas. Nuestro modelo comercial consiste en vender o licenciar la ingeniería a empresas que se encargan de fabricar, validar e integrar los equipos.</p>
-<h3>Nuestra visión a largo plazo</h3>
-<p>Nuestra visión es que una microempresa pueda integrar la gestión comercial, la atención al cliente y la coordinación del trabajo en una misma operación. Cada negocio decide qué funciones utilizar por separado y cuáles conectar.</p>
-<p>La robótica forma parte de nuestra visión a largo plazo para extender la automatización a tareas físicas bajo supervisión humana.</p>
-<a class="vision-back" href="index.html#contacto">Contactar con ADNEKO →</a>
+<adneko-header></adneko-header>
+<main>
+<section class="hero">
+<img src="card-inteligencia.png" alt="" fetchpriority="high">
+<div class="shell">
+<div class="kicker">Pérez Zeledón · Costa Rica</div>
+<h1>Somos ADNEKO</h1>
+<p>Desarrollamos tecnología para que las microempresas puedan llegar a más clientes y automatizar su trabajo diario. Para la industria, diseñamos equipos de cómputo y control.</p>
+<a class="action" href="#vision">Conocer nuestras divisiones <span aria-hidden="true">↓</span></a>
 </div>
-      <div class="people"><article class="person"><div class="label">FUNDADOR / SISTEMA E IA</div><div class="person-head"><span class="person-photo"><img src="founder-silvio.png" alt="Silvio Dell’Oglio"></span><h3>Silvio Dell’Oglio</h3></div></article><article class="person"><div class="label">CO-FUNDADOR / FINANZAS</div><div class="person-head"><span class="person-photo"><img src="founder-cristian.png" alt="Cristian Rojas"></span><h3>Cristian Rojas</h3></div></article></div><section class="ai-native" aria-label="Inteligencia Artificial Nativa"><h3>Inteligencia Artificial Nativa</h3><span class="neko-photo"><img src="neko-physical-face-correct.webp" alt="NEKO"></span><div class="neko-role">Análisis / Automatización / Optimización operativa</div></section><div class="back"><a class="btn" href="index.html">Volver a ADNEKO</a></div>
-    </section>
-  </main>
-  <footer><div class="shell footer-content"><div class="footer-contact"><span>© <span id="year"></span> ADNEKO · Costa Rica</span><span aria-hidden="true">/</span><a href="mailto:cocontact@adneko.com">cocontact@adneko.com</a><span aria-hidden="true">/</span><a href="https://wa.me/50670511872" target="_blank" rel="noopener noreferrer">WhatsApp +506 7051 1872</a></div></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</section>
+<section class="shell areas" id="vision" aria-labelledby="areas-title">
+<div class="kicker">Qué hacemos</div>
+<h2 id="areas-title">Nuestras tres divisiones</h2>
+<div class="grid">
+<article class="division">
+<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="5" width="28" height="24" rx="3"/><path d="M3 12h28M8 8.5h.4m4 0h.4M9 35h10m-5-6v6"/><rect x="22" y="16" width="15" height="21" rx="2.5" fill="#07101e"/><path d="M28 33h3"/></svg>
+<h3>Soluciones digitales</h3>
+<p>Creamos apps y plataformas web para ventas, pedidos y reservas. Nuestros ecosistemas digitales conectan a comercios, restaurantes y profesionales con su comunidad. También desarrollamos herramientas para medios locales.</p>
+<a class="link" href="catalogo.html#grupo-1">Explorar soluciones <span aria-hidden="true">↗</span></a>
+</article>
+<article class="division">
+<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="6"/><circle cx="7" cy="7" r="4"/><circle cx="33" cy="7" r="4"/><circle cx="7" cy="33" r="4"/><circle cx="33" cy="33" r="4"/><path d="m10 10 6 6m8 8 6 6m0-20-6 6m-8 8-6 6"/></svg>
+<h3>Automatización de microempresas con IA</h3>
+<p>Diseñamos sistemas que organizan tareas, coordinan equipos y verifican resultados. Cada uno cumple una función por separado. Los diseñamos para que, juntos, puedan automatizar procesos completos bajo supervisión humana.</p>
+<a class="link" href="catalogo.html#grupo-4">Explorar automatización <span aria-hidden="true">↗</span></a>
+</article>
+<article class="division">
+<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="8" y="8" width="24" height="24" rx="3"/><rect x="14" y="14" width="12" height="12" rx="1"/><path d="M14 3v5m6-5v5m6-5v5M14 32v5m6-5v5m6-5v5M3 14h5m-5 6h5m-5 6h5m24-12h5m-5 6h5m-5 6h5"/></svg>
+<h3>Ingeniería de hardware</h3>
+<p>Desarrollamos la ingeniería de equipos para fabricantes e integradores industriales. Ofrecemos diseños y especificaciones que pueden adquirir o licenciar para construir y validar sus equipos.</p>
+<a class="link" href="catalogo.html#hardware">Explorar hardware <span aria-hidden="true">↗</span></a>
+</article>
+</div>
+</section>
+<section class="future">
+<div class="shell">
+<div class="future-copy">
+<div class="kicker">Nuestra visión</div>
+<h2>Del trabajo digital a la robótica</h2>
+<p>Queremos que cada microempresa pueda empezar con una sola herramienta y conectar más funciones a medida que crece, desde la atención al cliente hasta la entrega de un pedido.</p>
+<p>La inteligencia artificial forma parte de cómo diseñamos esas herramientas. A largo plazo, queremos llevar la automatización al trabajo físico mediante la robótica.</p>
+</div>
+<img src="neko-physical-face-correct.webp" alt="Ilustración de un rostro robótico" loading="lazy">
+</div>
+</section>
+<section class="shell team">
+<div class="kicker">Quiénes somos</div>
+<h2>Equipo fundador</h2>
+<div class="people">
+<article class="person">
+<img src="founder-silvio.png" alt="Silvio Dell’Oglio" loading="lazy">
+<div><h3>Silvio Dell’Oglio</h3><p>Fundador · Sistemas e IA</p></div>
+</article>
+<article class="person">
+<img src="founder-cristian.png" alt="Cristian Rojas" loading="lazy">
+<div><h3>Cristian Rojas</h3><p>Cofundador · Finanzas</p></div>
+</article>
+</div>
+</section>
+<div class="shell contact">
+<h2>Hablemos de su proyecto</h2>
+<a class="action" href="index.html#contacto">Contactar con ADNEKO <span aria-hidden="true">→</span></a>
+<a class="link" style="margin-top:0" href="index.html">Volver al inicio</a>
+</div>
+</main>
+<footer><div class="shell footer-content"><div class="footer-contact"><span>© <span id="year"></span> ADNEKO · Costa Rica</span><span aria-hidden="true">/</span><a href="mailto:cocontact@adneko.com">cocontact@adneko.com</a><span aria-hidden="true">/</span><a href="https://wa.me/50670511872" target="_blank" rel="noopener noreferrer">WhatsApp +506 7051 1872</a></div></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script>
 </body>
 </html>
