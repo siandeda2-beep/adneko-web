@@ -34,7 +34,6 @@ class AdnekoHeader extends HTMLElement {
           <nav class="links" id="adneko-global-links" aria-label="Navegación principal">
             <a href="quienes-somos.html">Quiénes somos</a>
             ${onCatalog ? '' : '<a href="catalogo.html">Catálogo</a>'}
-            <a href="catalogo.html#hardware">HARDWARE</a>
             <a href="blog.html">Blog</a>
             <a href="${contactHref}" class="nav-cta">Hablemos</a>
           </nav>
